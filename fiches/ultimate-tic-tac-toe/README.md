@@ -3,6 +3,8 @@
 **Jouer :** https://www.codingame.com/multiplayer/bot-programming/tic-tac-toe
 **Où on en est :** Bronze depuis 15:29:58 UTC ; (Bois dès 14:39) ; relevé API de 16:19 UTC : rang 1 sur 5 453, score 30,17 contre 26,92 pour le boss, classement à 31 % **[notre run]**. Pas encore en Silver.
 
+**À lire aussi :** [bonnes pratiques d'un membre de l'équipe](bonnes-pratiques.md) (montée du 27 nov 2026 : ce qui a marché, les erreurs à ne plus refaire, ligue par ligue).
+
 **Le chemin**
 - **Bois :** morpion 3×3 : minimax exact, ne perd jamais ; 100 %, score 22,59 contre 14,69.
 - **Bronze :** Ultimate (9 grilles), même format d'entrée ; l'ancienne version cesse de jouer. Il a fallu un MCTS.

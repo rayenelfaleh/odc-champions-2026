@@ -3,6 +3,8 @@
 **Jouer :** https://www.codingame.com/multiplayer/bot-programming/tron-battle
 **Où on en est :** Bronze depuis 16:10 UTC (Bois 2 dès 12:10, Bois 1 dès 14:01) ; relevé API de 16:19 UTC : rang 1 sur 1 698, score 27,13 contre 25,79 pour le boss, classement à 14 % **[notre run]**. Le score n'est pas final avant 100 %.
 
+**À lire aussi :** [bonnes pratiques d'un membre de l'équipe](bonnes-pratiques.md) (montée du 27 nov 2026 : ce qui a marché, les erreurs à ne plus refaire, ligue par ligue).
+
 **Le chemin**
 - **Bois 2 :** 2 joueurs, grille 30×20, 100 ms par tour, un mur ou une trace = élimination. Il fallait un bot sans coup illégal qui évite les impasses (v2 Python : remplissage + territoire).
 - **Bois 1 :** aucun changement de règle noté dans nos fichiers (*non vérifié*). Il fallait chercher en avance : la v2 perdait la course au territoire (88 défaites sur 212 en Bois 2, 14:00 UTC), la v3 C++ à recherche a pris le relais.
