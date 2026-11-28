@@ -24,6 +24,12 @@ Pour des étudiants. Tiré de nos essais du 27 nov 2026 sur cinq jeux CodinGame 
 - [Hypersonic — Bois 1 pour l'instant](hypersonic/)
 - [Ultimate Tic-Tac-Toe — Bronze atteint](ultimate-tic-tac-toe/)
 
+Nouveaux jeux, démarrés le 28 nov 2026 (challenges officiels récents, les plus proches du format attendu le 3 décembre) :
+
+- [SnakeByte (Winter Challenge 2026)](snakebyte/)
+- [Soak Overflow (Summer Challenge 2025)](soak-overflow/)
+- [Back Track King (Summer Challenge 2026)](back-track-king/)
+
 Chaque jeu a son dossier : la fiche (`README.md`) et un dossier `trouvailles/`, un fichier par trouvaille.
 
 Un nouveau jeu ? Copie [`_modele.md`](_modele.md). Une trouvaille ? Copie [`_modele-trouvaille.md`](_modele-trouvaille.md) et suis [comment contribuer](../CONTRIBUTING.md).

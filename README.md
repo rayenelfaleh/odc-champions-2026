@@ -35,6 +35,8 @@ Nos bots d'entraînement (compte `sg0-degodas`), au 28 nov 2026 à 13:33 UTC (lu
 | Troll Farm | 🥇 Or | 71 / 465 | 365 / 2 267 | [fiche](fiches/troll-farm/) |
 | Mad Pod Racing | 🥇 Or | 9 421 / 23 613 | 11 786 / 237 058 | [fiche](fiches/mad-pod-racing/) |
 
+Trois nouveaux jeux démarrés le 28 nov (challenges officiels récents, 2 joueurs, ligues qui ajoutent des règles) : [SnakeByte](fiches/snakebyte/), [Soak Overflow](fiches/soak-overflow/) et [Back Track King](fiches/back-track-king/). Tous les trois en Bronze à 19:05 UTC.
+
 Trois jeux ont atteint la Légende dans la nuit du 27 au 28 novembre, avec les versions soumises le 27. Prochaine étape : monter dans le classement de la Légende, et passer l'Or sur les deux autres.
 
 ## Par où commencer
