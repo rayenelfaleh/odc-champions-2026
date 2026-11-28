@@ -32,7 +32,7 @@ Le mode d'emploi pas à pas : **[Utiliser les templates](../docs/utiliser-les-te
 
 - **Aucune stratégie de jeu** : elle dépend du jeu, c'est ton travail.
 - **Aucun simulateur** : il est propre à chaque jeu. Le prompt 4 demande comment tester sans le site ; l'[arène](../arena/) sert à s'entraîner au protocole.
-- **Pas tes fichiers de suivi remplis** : ils restent dans ton dossier de travail, hors de ce repo public.
+- **Pas tes fichiers de suivi remplis** : ils restent dans ton dossier de travail. Ton bot d'entraînement, lui, peut être partagé dans [`bots/`](../bots/).
 
 ## Vérifier les outils
 

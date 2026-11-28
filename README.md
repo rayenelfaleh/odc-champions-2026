@@ -2,7 +2,7 @@
 
 **La base commune des équipes de Leaders University** pour ODC Champions 2026 (Orange Digital Center × CodinGame) : briefing, méthode, fiches par jeu et outils d'entraînement.
 
-> ⚠️ **Ce repo est public.** Le règlement interdit tout partage de code entre équipes. Notre règle ici : **jamais** de code de compétition, ni de prompts utilisés pendant une épreuve, ni de liens de connexion. Uniquement des méthodes, des ressources et des squelettes génériques.
+> 🔒 **Ce repo est privé**, réservé aux membres invités de l'équipe. On y partage la méthode, les trouvailles et le code de nos bots d'**entraînement**. **Jamais** rien pendant une épreuve officielle (3, 9 et 10 décembre) : le règlement interdit le partage de code entre équipes. Voir [Contribuer](CONTRIBUTING.md).
 
 ## Les dates (heure de Tunis)
 
@@ -63,6 +63,7 @@ Trois jeux ont atteint la Légende dans la nuit du 27 au 28 novembre, avec les v
 | [`arena/`](arena/) | Arène locale : fais combattre 2 à 4 bots sur ton PC |
 | [`starters/`](starters/) | Squelettes de bots génériques (Python, C++) |
 | [`templates/`](templates/) | Kit de démarrage : suivi (statut, versions, leçons, défaites), prompts pour l'IA, outil de bilan |
+| [`bots/`](bots/) | Le code de nos bots d'entraînement, un dossier par jeu et par personne |
 | [`examples/`](examples/) | Un bot d'exemple à battre (Tron Battle) |
 
 ## Contribuer
