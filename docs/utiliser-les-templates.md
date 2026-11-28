@@ -2,7 +2,7 @@
 
 **Le point :** sur un jeu inconnu, ne pars jamais d'une page blanche. Copie le [kit](../templates/), remplis les fichiers dans l'ordre ci-dessous, et tu as un bot légal en ligne et un suivi propre en 30 minutes.
 
-Toutes les commandes se lancent **depuis le dossier du repo**. Ton dossier de travail est `../mon-jeu`, **à côté** du repo, jamais dedans : ce repo est public, ton bot et ton suivi restent chez toi.
+Toutes les commandes se lancent **depuis le dossier du repo**. Ton dossier de travail est `../mon-jeu`, **à côté** du repo, jamais dedans : tu y travailles librement, et tu partages ensuite ton bot d'entraînement dans [`bots/`](../bots/) par une pull request.
 
 > Windows : lance les commandes dans Git Bash et remplace `python3` par `py`. Elles ont été testées sur macOS seulement.
 
@@ -153,4 +153,4 @@ Tirées de nos cinq jeux d'entraînement de novembre 2026.
 
 Une trouvaille utile aux autres (un piège, une règle qui change, une mesure) va dans le repo commun, en **un petit fichier**, sans code de bot : voir [Contribuer](../CONTRIBUTING.md). Une leçon valable pour tous les jeux va dans le tableau « Erreur → correction → règle » des [bonnes pratiques](bonnes-pratiques.md).
 
-Tes fichiers de suivi, ton bot et tes prompts remplis restent dans `../mon-jeu`, hors du repo.
+Tes fichiers de suivi et tes prompts remplis restent dans `../mon-jeu`. Ton bot d'entraînement peut être partagé dans [`bots/`](../bots/) : voir [Contribuer](../CONTRIBUTING.md).
